@@ -19,12 +19,7 @@ This code implements a finite-volume solver for the **2-D temporally-developing 
 
 ### Compressible Navier-Stokes (2-D)
 
-$$
-\frac{\partial \mathbf{U}}{\partial t} 
-+ \frac{\partial \mathbf{F}_x}{\partial x} 
-+ \frac{\partial \mathbf{F}_y}{\partial y} 
-= \mathbf{S}
-$$
+$$\frac{\partial \mathbf{U}}{\partial t} + \frac{\partial \mathbf{F}_x}{\partial x} + \frac{\partial \mathbf{F}_y}{\partial y} = \mathbf{S}$$
 
 where $\mathbf{U} = [\rho, \rho u, \rho v, \rho E, \rho Z, \rho Y, \rho Z^2]^T$, with $Z$ the mixture fraction and $Y$ the reaction progress variable.
 
